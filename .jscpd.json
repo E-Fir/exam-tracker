@@ -1,0 +1,9 @@
+{
+  "threshold": 0,
+  "reporters": ["console"],
+  "ignore": [],
+  "ignorePattern": ["import .*", "^\\s*import .*"],
+  "minLines": 14,
+  "maxLines": 1000,
+  "exitCode": 1
+}

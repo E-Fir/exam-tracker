@@ -1,0 +1,11 @@
+#!/bin/bash
+set -e
+
+PROJECT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+
+echo "=== ESLint ==="
+cd "$PROJECT_DIR" && npx eslint . 2>&1 || true
+
+echo ""
+echo "=== jscpd (duplicate detection) ==="
+cd "$PROJECT_DIR" && npx jscpd src/ 2>&1 || true
